@@ -1,0 +1,20 @@
+bsky:
+  bsky_username: 
+  bsky_password: 
+
+gcp:
+  google_application_credentials: 
+  gcp_project_id: 
+  gcp_dataset_id: 
+
+data:
+  profiles_table_name: profiles
+  feeds_table_name: feeds
+  posts_table_name: posts
+  feed_posts_table_name: feed_posts
+
+scraping:
+  feed_batch_size: 50
+  max_posts_per_feed: 25000
+  default_retries: 15
+  threads: 5
